@@ -3,6 +3,7 @@ const button = document.querySelector("#check-button");
 const result = document.querySelector("#check-result");
 
 async function checkPassword() {
+    if (button.disabled) return;
     const password = input.value;
     result.className = "";
     result.textContent = "";

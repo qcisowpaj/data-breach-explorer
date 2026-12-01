@@ -26,10 +26,10 @@ async function printLargestBreach() {
     let accounts = document.querySelector("#largest-accounts");
     let date = document.querySelector("#largest-date");
     let data = document.querySelector("#largest-data");
-    name.innerHTML = largest.Name;
-    accounts.innerHTML = largest.PwnCount;
-    date.innerHTML = largest.BreachDate;
-    data.innerHTML = [...largest.DataClasses].join(', ');
+    name.textContent = largest.Name;
+    accounts.textContent = largest.PwnCount;
+    date.textContent = largest.BreachDate;
+    data.textContent = [...largest.DataClasses].join(', ');
 }
 async function printRecentBreach() {
     const breaches = await getBreaches();
@@ -42,10 +42,10 @@ async function printRecentBreach() {
     let accounts = document.querySelector("#recent-accounts");
     let date = document.querySelector("#recent-date");
     let data = document.querySelector("#recent-data");
-    name.innerHTML = recent.Name;
-    accounts.innerHTML = recent.PwnCount;
-    date.innerHTML = recent.BreachDate;
-    data.innerHTML = [...recent.DataClasses].join(', ');
+    name.textContent = recent.Name;
+    accounts.textContent = recent.PwnCount;
+    date.textContent = recent.BreachDate;
+    data.textContent = [...recent.DataClasses].join(', ');
 }
 
 
@@ -54,7 +54,7 @@ async function searchBreaches() {
     const input = document.querySelector("#search input");
     const results = document.querySelector("#search-results");
     const text = input.value.trim().toLowerCase();
-    results.innerHTML = "";
+    results.textContent = "";
     if (text == "") return;
     results.textContent = "Searching...";
     try {
@@ -66,7 +66,7 @@ async function searchBreaches() {
                 breach.Domain.toLowerCase().includes(text))
                 matches.push(breach);
         }
-        results.innerHTML = "";
+        results.textContent = "";
         if (matches.length == 0) {
             results.textContent = "No breaches found.";
             return;
