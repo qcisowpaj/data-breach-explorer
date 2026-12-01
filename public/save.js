@@ -19,7 +19,7 @@ function updateSaveButtons() {
     const buttons = document.querySelectorAll(".save-button");
     for (const button of buttons) {
         const saved = savedNames.has(button.dataset.name);
-        button.textContent = saved ? "Saved" : "Save";
+        button.textContent = saved ? "Unsave" : "Save";
         button.setAttribute("aria-pressed", saved);
     }
 }
