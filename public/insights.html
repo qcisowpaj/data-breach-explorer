@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="insights.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
+    <script src="insights.js" defer></script>
+    <title>Insights | Data Breach Explorer</title>
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="insights.html" aria-current="page">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html">Saved</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div id="page-heading">
+            <h1>Data Breach Insights</h1>
+            <p>Explore trends, exposed data types, and the largest known data breaches.</p>
+        </div>
+        <p id="insights-message">Loading data...</p>
+        <div id="insights-content" hidden>
+            <div id="overview">
+                <div class="stat-card">
+                    <p>Total Breaches</p>
+                    <p id="total-breaches"></p>
+                </div>
+                <div class="stat-card">
+                    <p>Verified Breaches</p>
+                    <p id="verified-breaches"></p>
+                </div>
+                <div class="stat-card">
+                    <p>Data Types</p>
+                    <p id="total-datatypes"></p>
+                </div>
+            </div>
+            <div id="charts">
+                <div class="chart-card">
+                    <h2>Breaches by Year</h2>
+                    <p>Number of recorded breaches by the year they occurred.</p>
+                    <div class="chart-container">
+                        <canvas id="year-chart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h2>Most Exposed Data Types</h2>
+                    <p>The ten most frequently reported categories of exposed data.</p>
+                    <div class="chart-container">
+                        <canvas id="datatype-chart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <h2>Largest Breaches</h2>
+                    <p>Top ten breaches ranked by affected accounts.</p>
+                    <div class="chart-container">
+                        <canvas id="largest-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+            <p id="data-note">Statistics are based on breaches listed by Have I Been Pwned. Affected account counts are not necessarily unique individuals.</p>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

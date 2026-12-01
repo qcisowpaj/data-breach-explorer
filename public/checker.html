@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="checker.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="checker.js" defer></script>
+    <title>Password Checker | Data Breach Explorer</title>
+</head>
+<body>
+    <nav>
+        <div id="site-name">
+            <a href="home.html">DataBreach<br>Explorer</a>
+        </div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="checker.html" aria-current="page">Password Checker</a></li>
+            <li><a href="saved.html">Saved</a></li>
+        </ul>
+    </nav>
+
+    <main class="password-page">
+        <div class="page-heading">
+            <p class="eyebrow">PASSWORD SECURITY</p>
+            <h1>Has your password<br>been exposed?</h1>
+            <p>Check whether your password has appeared in known data breaches.</p>
+        </div>
+
+        <div class="checker-panel">
+            <div class="checker-heading">
+                <h2>Check Your Password</h2>
+                <p>Enter a password to check if it has been compromised.</p>
+            </div>
+
+            <div class="password-form">
+                <label for="password-input">Password</label>
+                <input
+                    type="password"
+                    id="password-input"
+                    placeholder="Enter password"
+                    autocomplete="off"
+                    spellcheck="false"
+                >
+                <button type="button" id="check-button">Check Password</button>
+            </div>
+
+            <div id="check-result" aria-live="polite"></div>
+
+            <p class="privacy-note">
+                Your full password should never be transmitted to the breach database.
+            </p>
+        </div>
+
+        <div class="information-panel">
+            <h2>How Does It Work?</h2>
+            <div class="information-grid">
+                <div class="information-card">
+                    <h3>01. Hash</h3>
+                    <p>Your password is converted into a SHA-1 hash in your browser.</p>
+                </div>
+                <div class="information-card">
+                    <h3>02. Compare</h3>
+                    <p>Only the first five characters of the hash are sent to the breach database.</p>
+                </div>
+                <div class="information-card">
+                    <h3>03. Result</h3>
+                    <p>Find out whether your password has appeared in known data breaches.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="security-note">
+            <h2>What If My Password Has Been Exposed?</h2>
+            <p>If your password appears in known breaches, stop using it and replace it with a strong, unique password. Consider using a password manager and enabling multi-factor authentication.</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

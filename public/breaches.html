@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>All Breaches | Data Breach Explorer</title>
+    <link rel="stylesheet" href="breaches.css">
+    <link rel="stylesheet" href="footer.css">
+    <script type="module" src="breaches.js"></script>
+    <script type="module" src="save.js"></script>
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html" aria-current="page">Breaches</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html">Saved</a></li>
+        </ul>
+    </nav>
+    <main class="breaches-page">
+        <header class="page-heading">
+            <p class="eyebrow">DATA BREACH EXPLORER</p>
+            <h1>All Breaches</h1>
+            <p>Browse known data breaches, compare affected accounts, and explore the details.</p>
+        </header>
+        <section class="browse-panel" aria-label="Browse breaches">
+            <div class="browse-toolbar">
+                <div class="sort-group">
+                    <label for="sort-by">Sort by</label>
+                    <select id="sort-by">
+                        <option value="alphabetical">Alphabetically</option>
+                        <option value="date">Breach date</option>
+                        <option value="accounts">Affected accounts</option>
+                    </select>
+                    <button id="sort-direction" type="button" aria-label="Sort A to Z">A → Z</button>
+                </div>
+                <div class="search-group">
+                    <label class="visually-hidden" for="breach-search">Search breaches</label>
+                    <input id="breach-search" type="search" placeholder="Search company or domain..." autocomplete="off">
+                </div>
+            </div>
+            <div class="results-meta">
+                <p id="results-count" aria-live="polite"></p>
+            </div>
+            <div class="list-header" aria-hidden="true">
+                <span>Company / Domain</span>
+                <span>Breach Date</span>
+                <span>Affected Accounts</span>
+                <span>Exposed Data</span>
+                <span></span>
+            </div>
+            <div id="breach-list" class="breach-list"></div>
+            <p id="list-message" class="list-message" role="status">Loading breaches...</p>
+            <div class="pagination">
+                <div class="page-size">
+                    <label for="page-size">Per page</label>
+                    <select id="page-size">
+                        <option value="20">20</option>
+                        <option value="50">50</option>
+                        <option value="100">100</option>
+                    </select>
+                </div>
+                <div class="page-buttons">
+                    <button id="prev-page" type="button">Previous</button>
+                    <span id="page-info">Page 1 of 1</span>
+                    <button id="next-page" type="button">Next</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

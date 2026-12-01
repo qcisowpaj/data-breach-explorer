@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Help | Data Breach Explorer</title>
+    <link rel="stylesheet" href="info.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html">Saved</a></li>
+        </ul>
+    </nav>
+    <main class="info-page">
+        <div class="page-heading">
+            <p class="eyebrow">HELP CENTER</p>
+            <h1>Help & Frequently Asked Questions</h1>
+            <p>Learn how to use Data Breach Explorer and understand its results.</p>
+        </div>
+        <section class="info-card">
+            <h2>How do I search for a breach?</h2>
+            <p>Enter a company name or domain on the Home or Breaches page. Search results are based on known breaches recorded by Have I Been Pwned.</p>
+        </section>
+        <section class="info-card">
+            <h2>How do sorting and pagination work?</h2>
+            <p>On the Breaches page, you can sort results alphabetically, by breach date, or by affected accounts. You can reverse the sorting order and display 20, 50, or 100 records per page.</p>
+        </section>
+        <section class="info-card">
+            <h2>How does the Password Checker work?</h2>
+            <p>Your password is converted into a SHA-1 hash inside your browser. Only the first five characters of that hash are sent through our backend to the Pwned Passwords API. The remaining hash is compared locally.</p>
+            <p>If your password is found, you should replace it with a strong, unique password. A password not found in the database is not necessarily secure.</p>
+        </section>
+        <section class="info-card">
+            <h2>How do Saved Breaches work?</h2>
+            <p>Click Save on a breach record to add it to your collection. Your saved records are associated with an anonymous Supabase user identity, so no registration is required.</p>
+            <p>Saved records are associated with your browser session. Clearing your browser data or switching devices may prevent you from accessing previous bookmarks.</p>
+        </section>
+        <section class="info-card" id="privacy">
+            <h2>Privacy & Data Handling</h2>
+            <p>The Password Checker does not send your complete password or complete SHA-1 hash to the application server. Only the five-character hash prefix is transmitted for the breach lookup.</p>
+            <p>Saved Breaches uses an anonymous user identifier and stores selected breach names in Supabase. The browser retains the authentication session so that saved records can be retrieved later.</p>
+            <p>The application is intended for educational use. Do not treat its results as a comprehensive security assessment.</p>
+        </section>
+        <section class="info-card">
+            <h2>Why are some results missing?</h2>
+            <p>The application only displays breaches available from its data source. Some incidents may be unverified, undisclosed, or not yet included in the public dataset.</p>
+        </section>
+        <section class="info-card">
+            <h2>What if something does not load?</h2>
+            <p>Try refreshing the page and checking your internet connection. If you are running the application locally, verify that the Node.js server is running and that the Supabase configuration is correct.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

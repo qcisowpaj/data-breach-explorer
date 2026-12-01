@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="home.js" defer></script>
+    <title>Data Breach Explorer</title>
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html" aria-current="page">Home</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="checker.html">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html">Saved</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div id="text">
+            <div><span>Has this company</span><span>been breached?</span></div>
+            <p>Search a company to see if it has appeared in a known data breach</p>
+        </div>
+        <div id="search">
+            <input type="text" placeholder="Search a company or domain">
+            <button>check</button>
+        </div>
+        <div id="search-results"></div>
+        <div id="stats">
+            <div id="stat-recent">
+                <p>Most recent breach</p>
+                <p><span>Company: </span><span id="recent-name"></span></p>
+                <p><span>Affected Accounts: </span><span id="recent-accounts"></span></p>
+                <p><span>Breach Date: </span><span id="recent-date"></span></p>
+                <p><span>Breached Data: </span><span id="recent-data"></span></p>
+            </div>
+            <div id="stat-largest">
+                <p>Largest breach</p>
+                <p><span>Company: </span><span id="largest-name"></span></p>
+                <p><span>Affected Accounts: </span><span id="largest-accounts"></span></p>
+                <p><span>Breach Date: </span><span id="largest-date"></span></p>
+                <p><span>Breached Data: </span><span id="largest-data"></span></p>
+            </div>
+            <div id="datatypes-title"><h1>What Data Gets Exposed?</h1></div>
+            <div id="stat-datatypes">
+                <div class="datatype">
+                    <p>Identity & Demographics</p>
+                    <p>Names, Usernames, Display names, Nicknames, Ages, Age groups, Dates of birth, Partial dates of birth, Genders, Nationalities, Citizenship statuses, Ethnicities, Races, Religions, Marital statuses, Relationship statuses, Sexual orientations, Spoken languages, Language preferences, Places of birth, Astrological signs</p>
+                </div>
+                <div class="datatype">
+                    <p>Contact & Location</p>
+                    <p>Email addresses, Recovery email addresses, Phone numbers, Partial phone numbers, Physical addresses, Geographic locations, Latitude and longitude pairs, Homepage URLs, User website URLs, Instant messenger identities, Social media profiles</p>
+                </div>
+                <div class="datatype">
+                    <p>Accounts & Authentication</p>
+                    <p>Passwords, Historical passwords, Password hints, Password strengths, PINs, Auth tokens, Security questions and answers, Encrypted keys, Mnemonic phrases</p>
+                </div>
+                <div class="datatype">
+                    <p>Government & Legal IDs</p>
+                    <p>Government issued IDs, Partial government issued IDs, Social security numbers, Passport numbers, Driver's licenses, Licence plates, Vehicle registration plates, Vehicle identification numbers (VINs)</p>
+                </div>
+                <div class="datatype">
+                    <p>Financial & Payment Data</p>
+                    <p>Credit cards, Partial credit card data, Credit card CVV, Bank account numbers, Account balances, Financial transactions, Payment histories, Payment methods, Credit scores, Credit status information, Loan information, Income levels, Earnings, Net worths, Financial investments, Taxation records, Utility bills, Living costs, Cryptocurrency wallet addresses</p>
+                </div>
+                <div class="datatype">
+                    <p>Employment & Education</p>
+                    <p>Employers, Company names, Job titles, Occupations, Employment statuses, Career levels, Professional skills, Years of professional experience, Job applications, Education levels, Academic records, School grades</p>
+                </div>
+                <div class="datatype">
+                    <p>Device & Technical Data</p>
+                    <p>IP addresses, Device information, Apps installed on devices, Cellular network names, Telecommunications carrier, IMEI numbers, IMSI numbers, MAC addresses, Device serial numbers, Browser user agent details, Login histories, Device usage tracking data, Time zones</p>
+                </div>
+                <div class="datatype">
+                    <p>Online Activity & Communications</p>
+                    <p>Website activity, Browsing histories, Forum posts, Comments, Private messages, Chat logs, SMS messages, Email messages, AI prompts, Customer interactions, Support tickets, Customer feedback</p>
+                </div>
+                <div class="datatype">
+                    <p>Health & Physical Data</p>
+                    <p>Personal health data, Health insurance information, HIV statuses, Disabilities, Physical attributes, Fitness levels, Drug habits, Drinking habits, Smoking habits, Eating habits, Tattoo status</p>
+                </div>
+                <div class="datatype">
+                    <p>Personal Life & Preferences</p>
+                    <p>Personal descriptions, Personal interests, Buying preferences, Purchasing habits, Travel habits, Travel plans, Work habits, Clothing sizes, Parenting plans, Family structure, Family members' names, Spouses names, Mothers maiden names, Home ownership statuses, Car ownership statuses</p>
+                </div>
+                <div class="datatype">
+                    <p>Social & Profile Data</p>
+                    <p>Profile photos, Photos, Avatars, Bios, Social connections, Address book contacts, Audio recordings, Profile statistics, VIP statuses, User statuses</p>
+                </div>
+                <div class="datatype">
+                    <p>Purchases & Service Records</p>
+                    <p>Purchases, Flights taken, Loyalty program details, Reward program balances, Shipment tracking numbers, Delivery instructions, Warranty claims, Appointments, Customer service records</p>
+                </div>
+                <div class="datatype">
+                    <p>Sensitive Personal Attributes</p>
+                    <p>Political views, Political donations, Charitable donations, Sexual fetishes, IQ levels, Beauty ratings, Socioeconomic levels, Deceased statuses, Deceased date</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

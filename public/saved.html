@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Saved Breaches | Data Breach Explorer</title>
+    <link rel="stylesheet" href="saved.css">
+    <link rel="stylesheet" href="footer.css">
+    <script type="module" src="saved.js"></script>
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html" aria-current="page">Saved</a></li>
+        </ul>
+    </nav>
+    <main class="saved-page">
+        <div class="page-heading">
+            <p class="eyebrow">DATA BREACH EXPLORER</p>
+            <h1>Saved Breaches</h1>
+            <p>View and revisit the data breaches you have saved.</p>
+        </div>
+        <div class="browse-panel">
+            <div class="results-meta">
+                <p id="results-count"></p>
+            </div>
+            <div class="list-header">
+                <span>Company</span>
+                <span>Date Saved</span>
+                <span></span>
+                <span>Action</span>
+            </div>
+            <div id="saved-list"></div>
+            <p id="saved-message">Loading saved breaches...</p>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="breach.css">
+    <link rel="stylesheet" href="footer.css">
+    <script src="breach.js" defer></script>
+    <script type="module" src="save.js"></script>
+    <title>Breach Details | Data Breach Explorer</title>
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html" class="active">Breaches</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html" aria-current="page">Saved</a></li>
+        </ul>
+    </nav>
+    <main>
+        <div id="back-link">
+            <a href="breaches.html">← Back to Breaches</a>
+        </div>
+        <p id="detail-message">Loading breach details...</p>
+        <div id="breach-content" hidden>
+            <div id="breach-heading">
+                <h1 id="breach-title"></h1>
+                <p id="breach-domain"></p>
+                <div id="breach-status"></div>
+                <button class="save-button" id="save-button" type="button">Save</button>
+            </div>
+            <div id="breach-stats">
+                <div class="stat-card">
+                    <p>Affected Accounts</p>
+                    <p id="breach-accounts"></p>
+                </div>
+                <div class="stat-card">
+                    <p>Breach Date</p>
+                    <p id="breach-date"></p>
+                </div>
+                <div class="stat-card">
+                    <p>Source</p>
+                    <p id="breach-source"></p>
+                </div>
+            </div>
+            <div id="breach-information">
+                <h2>Breach Information</h2>
+                <div class="info-row">
+                    <span>Name</span>
+                    <span id="breach-name"></span>
+                </div>
+                <div class="info-row">
+                    <span>Added to HIBP</span>
+                    <span id="breach-added"></span>
+                </div>
+                <div class="info-row">
+                    <span>Last Updated</span>
+                    <span id="breach-modified"></span>
+                </div>
+                <div class="info-row">
+                    <span>Verification</span>
+                    <span id="breach-verified"></span>
+                </div>
+            </div>
+            <div id="breach-datatypes">
+                <h2>Exposed Data</h2>
+                <div id="breach-tags"></div>
+            </div>
+            <div id="breach-description">
+                <h2>Description</h2>
+                <p id="description-text"></p>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

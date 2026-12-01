@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About | Data Breach Explorer</title>
+    <link rel="stylesheet" href="info.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <nav>
+        <div id="site-name"><a href="home.html">DataBreach<br>Explorer</a></div>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="breaches.html">Breaches</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="checker.html">Password Checker</a></li>
+            <li><a href="saved.html">Saved</a></li>
+        </ul>
+    </nav>
+    <main class="info-page">
+        <div class="page-heading">
+            <p class="eyebrow">ABOUT THE PROJECT</p>
+            <h1>About Data Breach Explorer</h1>
+            <p>A web application for exploring known data breaches and understanding digital security risks.</p>
+        </div>
+        <section class="info-card">
+            <h2>Our Purpose</h2>
+            <p>Data Breach Explorer makes publicly available breach information easier to search, understand, and analyze. The goal is to help users understand how data breaches occur, what information can be exposed, and how to improve their online security.</p>
+        </section>
+        <section class="info-section">
+            <h2>What Can You Do?</h2>
+            <div class="info-grid">
+                <div class="feature-card">
+                    <h3>Search Breaches</h3>
+                    <p>Search companies and domains to explore known data breach incidents.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Explore Insights</h3>
+                    <p>Visualize breach trends, affected accounts, and frequently exposed data types.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Check Passwords</h3>
+                    <p>Check whether a password has appeared in known breaches using a privacy-preserving hash comparison.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Save Breaches</h3>
+                    <p>Save interesting breach records and revisit them using an anonymous session.</p>
+                </div>
+            </div>
+        </section>
+        <section class="info-card">
+            <h2>Technology</h2>
+            <p>The application uses HTML, CSS, and JavaScript for its frontend, with Node.js and Express providing backend API endpoints. Supabase provides database storage and anonymous authentication.</p>
+            <p>Fuse.js supports fuzzy searching, while Chart.js is used to visualize breach statistics.</p>
+        </section>
+        <section class="info-card">
+            <h2>Data Source</h2>
+            <p>Breach information is obtained from the public APIs provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>. The application organizes and presents this information for educational and informational purposes.</p>
+        </section>
+        <section class="info-card">
+            <h2>Limitations</h2>
+            <p>Not every data breach is publicly known or included in the dataset. A company or password not appearing in the results does not guarantee that it is secure.</p>
+            <p>Affected account counts may overlap across incidents and should not be interpreted as the number of unique individuals affected.</p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-top">
+                <a href="home.html" class="footer-brand">DataBreach Explorer</a>
+                <ul class="footer-links">
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="help.html#privacy">Privacy</a></li>
+                    <li><a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Data Source</a></li>
+                </ul>
+            </div>
+            <p class="footer-description">Explore known data breaches and assess password exposure.</p>
+            <div class="footer-bottom">
+                <p>Breach data provided by <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a>.</p>
+                <p>INST377 Course Project</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
