@@ -242,19 +242,6 @@ main {
     font-size: 14px;
     line-height: 1.7;
 }
-/* footer */
-footer {
-    border-top: #6EA8FE solid 1px;
-    margin-top: 100px;
-    height: 100px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-footer p {
-    color: #AFC4E8;
-    font-size: 13px;
-}
 /* responsive */
 @media (max-width: 600px) {
     nav ul {
