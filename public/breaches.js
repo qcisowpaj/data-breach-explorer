@@ -127,7 +127,7 @@ async function loadBreaches() {
     renderBreaches();
     } catch (error) {
         message.hidden = false;
-        message.textContent = "Failed to load breach data. Check that server.js is running.";
+        message.textContent = "Failed to load breach data. Check that index.js is running.";
         console.error(error);
     }
 }
