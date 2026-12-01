@@ -133,7 +133,9 @@ app.delete("/api/bookmarks/:name", async (req, res) => {
         res.status(500).json({ error: "Failed to remove bookmark" });
     }
 });
-
+app.get("/", (req, res) => {
+    res.redirect("/home.html");
+});
 app.listen(3000, () => {
     console.log("Server running at http://localhost:3000");
 });
