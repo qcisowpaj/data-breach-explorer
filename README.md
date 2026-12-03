@@ -41,7 +41,8 @@ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_publishable_key
 
 You also need to enable anonymous authentication in your Supabase project, create a `Bookmarks` table and configure the appropriate Row Level Security(RLS) policies, making sure users can only access their own saved records.
 ## 3. Running the Application
-In the directory that has `index.js`, run `npm start` to start the server. Then you can access the corresponding localhost address in your browser. (You might need to change the port number in the URL.)
+In the directory that has `index.js`, run `npm start` to start the server, then open
+http://localhost:3000 in your browser.
 ## 4. Running Tests
 The project currently does not include automated tests. Developers can manually test the following functionalities:
 - Search for a company
